@@ -1,8 +1,12 @@
 # Data
 
 **Source:** [Kaggle | Personalized Piano Learning Dataset](https://www.kaggle.com/datasets/ziya07/personalized-piano-learning-dataset)
-
-- This dataset is most likely synthetic.
+> IMPORTANT NOTE!
+>
+> This dataset is most likely synthetic, and I made some heavy changes
+> to it to make it more realistic and better for Machine Learning
+> algorithms. Details of the changes can be found on [[adjusting-the-dataset]]
+> page.
 
 ## Description
 
@@ -335,23 +339,3 @@ be technical in nature (i.e. They can't hit the right notes). Our system
 should focus on strategies that target this area.
   - However, users rhythm accuracy is is actually quite high (~90%), which
   means the issue largely lies on note selection.
-
-### Limitations
-
-Like mentioned earlier, the data is most likely synthetic.
-The distributions are too perfect, they don't really reflect reality.
-
-For example, this graph:
-
-![Performance Improvement by Feedback](improve_feedback.png)
-
-Shows that the feedback users gave on sessions had practically
-no impact on whether they actually improved or not.
-
-This means I have two options:
-
-1. Adjust the system in a way that can work with these
-limitations.
-2. Inject more randomness into the data.
-
-I will most likely go with path 1.

@@ -17,4 +17,5 @@ practice exercises and strategies to help against their specific struggles.
 ## Index
 
 - [[data]]
+  - [[adjusting-the-dataset]]
 - [[Beats Per Minute]]
