@@ -5,7 +5,7 @@
 >
 > This dataset is most likely synthetic, and I made some heavy changes
 > to it to make it more realistic and better for Machine Learning
-> algorithms. Details of the changes can be found on [[adjusting-the-dataset]]
+> algorithms. Details of the changes can be found on [[Adjusting the Data]]
 > page.
 
 ## Description
