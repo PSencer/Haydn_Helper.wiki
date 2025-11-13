@@ -18,4 +18,5 @@ practice exercises and strategies to help against their specific struggles.
 
 - [[data]]
   - [[adjusting-the-dataset]]
+  - [[feature-engineering]]
 - [[Beats Per Minute]]

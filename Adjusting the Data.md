@@ -118,8 +118,105 @@ Here are the noise levels I used:
 | Time to Correct Mistakes (s) | 15% | 4 | 21 |
 | Error Rate | 20% | 0 | 10 |
 
-## New Dataset
+### 4. Defining Real Songs
 
-Here's a glimpse at how the dataset looks now.
+Right now, the "Song/Exercise ID" column is worse than useless.
+The data inside are just placeholders, Song A-D, and when I checked
+the actual impact that each song had, I found this:
 
-![Data Head](new_data_head.png)
+```txt
+Song Properties
+-------------------------
+                  Error Rate  Accuracy Score (%)  Rhythm Precision (%)  \
+Song/Exercise ID                                                         
+Song A                  4.47               84.56                 89.29   
+Song B                  4.64               84.76                 89.26   
+Song C                  4.52               84.15                 89.05   
+Song D                  4.53               84.51                 89.65   
+
+                  Speed (BPM)  Time to Correct Mistakes (s)  \
+Song/Exercise ID                                              
+Song A                 124.36                         11.99   
+Song B                 124.75                         11.75   
+Song C                 124.70                         11.77   
+Song D                 124.37                         11.90   
+
+                  Performance Improvement
+Song/Exercise ID                                                        
+Song A                               0.30
+Song B                               0.25
+Song C                               0.28
+Song D                               0.27
+```
+
+Not only were the songs not even real, they had **NO EFFECT** on
+the performance metrics at all.
+
+I decided to pick 4 well-known songs with defined difficulty levels
+and sub them in for the placeholders. Then, I adjusted the performance
+metrics based on the chosen difficulty.
+
+**Chosen Songs:**
+
+- Song A -> Twinkle Twinkle Little Star (easy)
+- Song B -> Ode to Joy (easy-medium)
+- Song C -> Für Elise (medium-hard)
+- Song D -> Minuet in G (medium)
+
+Here is how I defined each metric for each song:
+
+```txt
+Song A: Twinkle Twinkle Little Star (Easy)
+ - Target Error Rate: 3.0%
+ - Target Accuracy: 88.0%
+ - Target Speed: 90 BPM
+
+Song B: Ode to Joy (Easy-Medium)
+ - Target Error Rate: 4.0%
+ - Target Accuracy: 85.0%
+ - Target Speed: 144 BPM
+
+Song C: Für Elise (beginning) (Medium-Hard)
+ - Target Error Rate: 5.5%
+ - Target Accuracy: 82.0%
+ - Target Speed: 144 BPM
+
+Song D: Minuet in G (Medium)
+ - Target Error Rate: 4.8%
+ - Target Accuracy: 84.0%
+ - Target Speed: 153 BPM
+```
+
+There wasn't a specific dataset I checked
+to come up with these metrics. They were just rough
+estimations to set each song apart in difficulty.
+
+After the adjustments, the new song properties look
+like this:
+
+```txt
+New Song Properties:
+--------------------------------------------------
+                  Error Rate  Accuracy Score (%)  Rhythm Precision (%)  \
+Song/Exercise ID                                                         
+Song A                  3.00                88.0                  92.0   
+Song B                  4.00                85.0                  90.0   
+Song C                  5.49                82.0                  87.0   
+Song D                  4.80                84.0                  89.0   
+
+                  Speed (BPM)  Time to Correct Mistakes (s)  \
+Song/Exercise ID                                              
+Song A                  90.00                          10.0   
+Song B                 142.96                          11.0   
+Song C                 143.12                          13.0   
+Song D                 152.86                          12.0   
+
+                  Performance Improvement  
+Song/Exercise ID                           
+Song A                               0.30  
+Song B                               0.25  
+Song C                               0.28  
+Song D                               0.27  
+```
+
+- I decided to keep Performance Improvement random, as it's my target variable.
