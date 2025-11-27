@@ -16,9 +16,9 @@ practice exercises and strategies to help against their specific struggles.
 
 ## Index
 
-- [[data]]
-  - [[adjusting-the-dataset]]
-  - [[feature-engineering]]
+- [[Data]]
+  - [[Adjusting the Data]]
+  - [[Feature Engineering]]
 - [[Model Training & Evaluation]]
 - [[website]]
 - [[Beats Per Minute]]
