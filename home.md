@@ -20,5 +20,5 @@ practice exercises and strategies to help against their specific struggles.
   - [[Adjusting the Data]]
   - [[Feature Engineering]]
 - [[Model Training & Evaluation]]
-- [[website]]
+- [[Website UI]]]]
 - [[Beats Per Minute]]
