@@ -18,10 +18,14 @@
 - Lives in a dorm by herself
 - Studies Electrical Engineering at the THD
 - Spends most of her time on campus
-- Wants to relax in her free time
 - No musical background
 - Wants to learn piano as a hobby
+
+**Pain Points:**
+
 - Doesn't have the time/money to get a professional tutor
+- Doesn't want her free time to be stressful
+- Finds popular sources of music lessons to be too difficult and overwhelming
 
 ### 2. Simon
 
@@ -29,7 +33,7 @@
 
 **Traits:**
 
-- Patient
+- Impatient
 - Passionate
 - Knowledgeable
 
@@ -42,17 +46,38 @@
   - Learned guitar from his parents
 - Wants to expand his knowledge by learning a new instrument
 - Has a lot of time to practice and learn
-- Already familiar with musical concepts, but his technique isn't up to par
+
+**Pain Points:**
+
+- Has higher expectations of himself because of his background
 - Doesn't quite understand why he can't play properly despite his experience
+- Easily frustrated whit repeated failure
 
 ## System Persona
 
-The chatbot will take the persona of Joseph Haydn, the mentor of Beethoven.
+### Sir Joseph Haydn
 
-The bot isn't an attempt to copy his personality, it's merely a way to make
-conversations more fun/interesting. This will help make the chat sessions
-more engaging, rather than just dryly listing methods/techniques for the user.
+![Haydn](haydn.jpeg)
 
-The system will speak in a slightly old-English way and refer to the user as
-"Student". It will act like a very wise and knowledgeable master that is
-imparting some knowledge onto their student.
+**Traits:**
+
+- Wise
+- Encouraging
+- Adaptive
+
+**Description:**
+
+- Persona of the historical composer Joseph Haydn, the mentor of Beethoven
+- Isn't meant to be a strict copy of the real composer, this persona is
+merely to make chat sessions more fun/engaging than dryly listing results
+of the models
+- Uses slightly formal, old-English phrasing
+- Refers to user as "Student"
+- Speaks concisely and to-the-point
+
+**During Chats:**
+
+- Asks for clarification before giving results and advice
+- Highlights important information to make it stick out
+- Provides structured, step-by-step guidance
+- Will not use musical lingo for users of the beginner skill level
