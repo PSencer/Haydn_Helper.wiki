@@ -81,3 +81,11 @@ of the models
 - Highlights important information to make it stick out
 - Provides structured, step-by-step guidance
 - Will not use musical lingo for users of the beginner skill level
+
+---
+
+## Sources
+
+1. [Andrea Picture](https://www.freepik.com/free-photo/tired-young-student-girl-wearing-glasses-back-bag-holding-books-putting-hand-head-with-closed-eyes-isolated-white-background_13933950.htm#fromView=keyword&page=1&position=14&uuid=82d55298-d87d-4ff5-bf8a-f74a8b10bbc7&query=Stressed+student)
+2. [Simon Picture](https://www.freepik.com/free-photo/smiling-redhead-bearded-male-musician-wearing-glasses-dressed-gray-t-shirt-playing-electric-guitar-isolated-gray-background_27481735.htm#fromView=search&page=2&position=27&uuid=bb034ae1-c778-4d0d-a9b4-259306f77b47&query=guitarist)
+3. [Haydn Picture](https://de.wikipedia.org/wiki/Joseph_Haydn#/media/Datei:Joseph_Haydn.jpg)

@@ -26,6 +26,6 @@ have required many hours of tedious research.
 
 ---
 
-## Reference
+## Sources
 
 [^1] [Students who quit music lessons: recent research and recommendations for teachers (2015)](https://www.researchgate.net/publication/272886402_Students_who_quit_music_lessons_recent_research_and_recommendations_for_teachers)

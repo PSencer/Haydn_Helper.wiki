@@ -10,16 +10,18 @@ It's named after [Joseph Haydn](https://en.wikipedia.org/wiki/Joseph_Haydn),
 the mentor of Beethoven.
 
 Users will be able to describe exactly what part of piano that they're
-struggling with.
-The system will find similar patterns in the [[data]], and give users personalized
+struggling with. The system will find similar patterns in the data, and give users personalized
 practice exercises and strategies to help against their specific struggles.
 
 ## Index
 
 - **Data**
-  - [[Data]]
-  - [[Adjusting the Data]]
-  - [[Feature Engineering]]
+  - [[Statistical Analysis]]
+  - [[Data Transformation]]
+  - [[Missing Values]]
+  - [[Duplicate Values]]
+  - [[Outliers]]
+  - [[Data Storage]]
 
 - **Models**
   - [[Model Training & Evaluation]]
