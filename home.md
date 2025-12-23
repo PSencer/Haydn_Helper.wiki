@@ -16,10 +16,18 @@ practice exercises and strategies to help against their specific struggles.
 
 ## Index
 
-- [[Data]]
+- **Data**
+  - [[Data]]
   - [[Adjusting the Data]]
   - [[Feature Engineering]]
-- [[Model Training & Evaluation]]
-- [[Website UI]]
-- [[Beats Per Minute]]
-- [[Right-fit]]
+
+- **Models**
+  - [[Model Training & Evaluation]]
+
+- **Conversational Design**
+  - [[Right-fit]]
+  - [[Personae]]
+
+- **Misc.**
+  - [[Website UI]]
+  - [[Beats Per Minute]]
