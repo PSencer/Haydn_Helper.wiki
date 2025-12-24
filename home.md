@@ -18,6 +18,8 @@ practice exercises and strategies to help against their specific struggles.
 - **Data**
   - [[Statistical Analysis]]
   - [[Data Transformation]]
+    - [[Defining Songs]]
+  - [[Data Types and Values]]
   - [[Missing Values]]
   - [[Duplicate Values]]
   - [[Outliers]]

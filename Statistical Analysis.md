@@ -5,6 +5,8 @@
 The final dataset contains 3,000 practice sessions from 200 unique users,
 with each user having 15 recorded practice sessions.
 
+## 5-Number-Evaluation
+
 ### Session Metrics
 
 - **Session Duration (mins)**
@@ -92,13 +94,24 @@ User feedback on practice sessions is fairly balanced:
 - "Good progress": ~758 sessions (25.3%)
 - "Great session!": ~728 sessions (24.3%)
 
+![Feedback graph](feedback.png)
+
 ### Performance Improvement
+
+#### Realistic Dataset
 
 - **No Improvement**: 2,178 sessions (72.6%)
 - **Improvement**: 822 sessions (27.4%)
 
-This imbalanced distribution is realistic, as consistent improvement is
-challenging and not achieved in every practice session.
+In my opinion, this imbalanced distribution is realistic, as consistent
+improvement is challenging and not achieved in every practice session.
+
+#### Fake Dataset
+
+- **No Improvement**: 2178 sessions (55.9%)
+- **Improvement**: 1722 sessions (46.1%)
+
+This more balanced dataset is healthier for models.
 
 ### Songs
 
@@ -108,6 +121,8 @@ Practice sessions are distributed across four songs of varying difficulty:
 - **Song B (Ode to Joy)**: ~750 sessions (25%)
 - **Song C (Für Elise)**: ~750 sessions (25%)
 - **Song D (Minuet in G)**: ~750 sessions (25%)
+
+![Songs graph](song_comparison.png)
 
 ## Key Observations
 

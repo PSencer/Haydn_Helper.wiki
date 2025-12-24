@@ -8,11 +8,12 @@ my changes.
 
 ```txt
 /data
-├── personalized_piano_learning_dataset.csv    # Original synthetic data
-├── ppl_ADJUSTED.csv                           # First round of adjustments
-├── ppl_REAL.csv                               # Second round of adjustments
-├── ppl_REAL_REAL.csv                          # Third round of adjustments
-└── ppl_REAL_REAL_REAL.csv                     # Final realistic version (used for training)
+|-- personalized_piano_learning_dataset.csv    # Original synthetic data
+|-- ppl_ADJUSTED.csv                           # First round of adjustments
+|-- ppl_REAL.csv                               # Second round of adjustments
+|-- ppl_REAL_REAL.csv                          # Third round of adjustments
+|-- ppl_REAL_REAL_REAL.csv                     # Final realistic version (used for training)
+|-- ppl_FAKE.csv                               # Final version with fake data (used for training)
 ```
 
 ## Rounds of Changes
@@ -63,7 +64,7 @@ my changes.
 
 ### Final Dataset: ppl_REAL_REAL_REAL.csv
 
-- **Size**: 3,000 rows × 31 columns
+- **Size**: 3000 rows × 31 columns
 - **Location**: `sas-en-ws-25-26/data/ppl_REAL_REAL_REAL.csv`
 
 **Final characteristics:**
@@ -72,15 +73,28 @@ my changes.
 - Meaningful correlations between feedback and improvement
 - Consistent user attributes across sessions
 - Real song names with appropriate difficulty metrics
+  - [[Defining Songs]]
 - Proper value distributions reflecting human performance
 - No [[Missing Values]]
 - No [[Duplicate Values]]
 - Realistic outliers retained
 - Proper type conversions applied
 
+### Final Fake Dataset: ppl_FAKE.csv
+
+Used Python's `Faker` library to create additional rows.
+I did this for two main reasons:
+
+**Final characteristics:**
+
+Same as realistic, except:
+
+- **Size**: 4000 rows x 31 columns
+- **Location**: `sas-en-ws-25-26/data/ppl_FAKE.csv`
+
 ### Column Preservation
 
-All five dataset versions maintain the same 31 columns to ensure compatibility:
+All dataset versions maintain the same 31 columns to ensure compatibility:
 
 1. User ID
 2. Session ID
@@ -126,4 +140,10 @@ Trained models and scalers are stored in the `/models` directory:
 └── regression_scaler.joblib       
 ```
 
+They're all trained on `ppl_REAL_REAL_REAL.csv`.
 These `.joblib` files can be loaded into the Streamlit page.
+
+## File Format
+
+All datasets use the CVS format.
+Encoding = UTF-8
