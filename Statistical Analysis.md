@@ -94,7 +94,7 @@ User feedback on practice sessions is fairly balanced:
 - "Good progress": ~758 sessions (25.3%)
 - "Great session!": ~728 sessions (24.3%)
 
-![Feedback graph](feedback.png)
+![Feedback graph](pictures/feedback.png)
 
 ### Performance Improvement
 
@@ -122,7 +122,7 @@ Practice sessions are distributed across four songs of varying difficulty:
 - **Song C (Für Elise)**: ~750 sessions (25%)
 - **Song D (Minuet in G)**: ~750 sessions (25%)
 
-![Songs graph](song_comparison.png)
+![Songs graph](pictures/song_comparison.png)
 
 ## Key Observations
 

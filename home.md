@@ -31,6 +31,7 @@ practice exercises and strategies to help against their specific struggles.
 - **Conversational Design**
   - [[Right-fit]]
   - [[Personae]]
+  - [[Use Cases]]
 
 - **Misc.**
   - [[Website UI]]

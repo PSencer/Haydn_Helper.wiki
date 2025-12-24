@@ -4,13 +4,14 @@
 
 ### 1. Andrea
 
-![Andrea](Andrea.jpg)
+![Andrea](pictures/Andrea.jpg)
 
 **Traits:**
 
 - Studious
 - Workaholic
 - Stressed
+- Time-poor
 
 **Description:**
 
@@ -29,7 +30,7 @@
 
 ### 2. Simon
 
-![Simon](Simon.jpg)
+![Simon](pictures/Simon.jpg)
 
 **Traits:**
 
@@ -57,7 +58,7 @@
 
 ### Sir Joseph Haydn
 
-![Haydn](haydn.jpeg)
+![Haydn](pictures/haydn.jpeg)
 
 **Traits:**
 

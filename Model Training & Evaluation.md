@@ -7,12 +7,9 @@ to implement, and good for the requirements.
 
 ## Training Process
 
-As mentioned in [[feature-engineering]]:
-
 - **Train/Test Split:** 80% training, 20% testing (`random_state=55`)
 - **Scaling:** `StandardScaler()` applied to classification and
 regression separately.
-- **Hyperparameters:** TBD
 
 ## Evaluation
 
