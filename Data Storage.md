@@ -134,14 +134,18 @@ Trained models and scalers are stored in the `/models` directory:
 
 ```txt
 /models
-├── classification_model.joblib       
-├── classification_scaler.joblib     
-├── regression_model.joblib         
-└── regression_scaler.joblib       
+|-- classification_model.joblib
+|-- classification_scaler.joblib
+|-- regression_model.joblib
+|-- regression_scaler.joblib
+|-- classification_model_FAKE.joblib
+|-- classification_scaler_FAKE.joblib
+|-- regression_model_FAKE.joblib
+|-- regression_scaler_FAKE.joblib
 ```
 
-They're all trained on `ppl_REAL_REAL_REAL.csv`.
-These `.joblib` files can be loaded into the Streamlit page.
+The ones that end with "_FAKE" are trained on `ppl_FAKE.csv`
+The others are trained on `ppl_REAL_REAL_REAL.csv`
 
 ## File Format
 

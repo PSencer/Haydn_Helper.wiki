@@ -191,19 +191,16 @@ scaled_value = (value - mean) / standard_deviation
 5. Time to Correct Mistakes (s)
 6. Repetition Rate
 7. User Engagement (sessions/week)
-
 8. Practice Time (mins)
 9. Session Duration (mins)
 10. Real-Time Feedback Received
 11. Adaptive Learning Path Adjustments
-
 12. skill_level_encoded
 13. feedback_encoded
 14. song_Song A
 15. song_Song B
 16. song_Song C
 17. song_Song D
-
 18. challenge_error
 19. challenge_accuracy
 20. challenge_rhythm
