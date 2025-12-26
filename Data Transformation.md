@@ -178,6 +178,16 @@ scaled_value = (value - mean) / standard_deviation
 - Augmented: 4,000 rows, 43.1% improvement
 - Better balance: 56.9% no improvement, 43.1% improvement
 
+## Round 6: Fake Data Adjustments
+
+Upon testing, I realised that the regression model is actually useless.
+Even with the worst combination of inputs, it always predicted that the rhythm
+precision would be 94%. I figured that this was because the range was so small
+(78-100), so I decided to change this column in the fake dataset.
+
+Now, the range is between 50% to 100%. And the model is much much more accurate
+on this dataset than the other.
+
 ## Final Feature Set
 
 ### Classification Model
@@ -214,4 +224,4 @@ scaled_value = (value - mean) / standard_deviation
 
 **22 Features**: Same as classification, excluding Rhythm Precision (target variable)
 
-**Target**: Rhythm Precision (%) (continuous: 78-100)
+**Target**: Rhythm Precision (%) (continuous: 78-100 Real, 52-100 Fake)
