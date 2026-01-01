@@ -32,7 +32,9 @@ practice exercises and strategies to help against their specific struggles.
   - [[Right-fit]]
   - [[Personae]]
   - [[Use Cases]]
+  - [[Chatbot Dialogs]]
 
 - **Misc.**
   - [[Website UI]]
   - [[Beats Per Minute]]
+  - [[Limitations & LLM Usage]]

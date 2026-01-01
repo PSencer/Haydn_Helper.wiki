@@ -1,21 +1,36 @@
 # Missing Values
 
-I checked for missing values using pandas' `isnull()` and `isna()` functions.
+I checked for missing values using pandas' `isnull()` function.
 
 **No missing values were found in any column.**
 
-All 3,000 rows contain complete data across all 31 features:
+```txt
+MISSING VALUES PER COLUMN
+--------------------------
+User ID                               0
+Session ID                            0
+Age                                   0
+Skill Level                           0
+Session Duration (mins)               0
+Practice Time (mins)                  0
+Song/Exercise ID                      0
+Learning Path Progress (%)            0
+Completion Status                     0
+Error Rate                            0
+Time to Correct Mistakes (s)          0
+Repetition Rate                       0
+Accuracy Score (%)                    0
+Speed (BPM)                           0
+Rhythm Precision (%)                  0
+User Engagement (sessions/week)       0
+User Feedback                         0
+Real-Time Feedback Received           0
+Adaptive Learning Path Adjustments    0
+Performance Improvement               0
+dtype: int64
 
-| Column Category | Number of Columns | Missing Values |
-|----------------|-------------------|----------------|
-| Identifiers | 3 | 0 |
-| Categorical | 2 | 0 |
-| Continuous Numerical | 7 | 0 |
-| Discrete Numerical | 7 | 0 |
-| Challenge Indicators | 6 | 0 |
-| Encoded Features | 2 | 0 |
-| One-Hot Encoded | 4 | 0 |
-| **TOTAL** | **31** | **0** |
+Total missing: 0
+```
 
 This makes sense, as the original data is almost definitely synthetic.
 During [[Data Transformation]], I didn't do anything that would erase data,
