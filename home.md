@@ -35,6 +35,5 @@ practice exercises and strategies to help against their specific struggles.
   - [[Chatbot Dialogs]]
 
 - **Misc.**
-  - [[Website UI]]
   - [[Beats Per Minute]]
   - [[Limitations & LLM Usage]]
